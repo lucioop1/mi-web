@@ -1,0 +1,47 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desayunos</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Restaurant proa</h1>
+        <img src="{% static 'img/restproa.png' %}" alt="Example Image" width="250" height="250">
+        <h2>Desayunos</h2>
+        <nav>
+            <ul>
+                
+                <li><a href="{% url 'index' %}">Inicio</a></li>
+                <li><a href="{% url 'pagina2' %}">Meriendas</a></li>
+                <li><a href="{% url 'pagina3' %}">Cenas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h3>Desayunos disponibles</h3>
+        <table border="1px solid black">
+            <tr>
+                <th>café</th>
+                <th><img src="{% static 'img/cafe.jpg' %}" alt="cafe" width="250" height="250"></th>
+                <th>" "</th>
+                <th>té</th>
+                <th><img src="{% static 'img/te.jpg' %}" alt="Medialunas" width="250" height="250"></th>
+                <th>chocolatada</th>
+                <th><img src="{% static 'img/chocolatada.jpg' %}" alt="chocolatada" width="250" height="250"></th>
+            </tr>
+    <table border="1px solid black">
+        <tr>
+            <th>medialunas</th>
+            <th><img src="{% static 'img/medialunas.jpg' %}" alt="Medialunas" width="250" height="250"></th>
+            <th>tostadas</th>
+            <th><img src="{% static 'img/tostadas.jpg' %}" alt="Tostadas" width="250" height="250"></th>
+            <th>facturas</th>
+            <th><img src="{% static 'img/facturas.jpg' %}" alt="factura" width="250" height="250"></th>
+        </tr>
+    </table>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Restaurant proa</h1>
+        <img src="{% static 'img/restproa.png' %}" alt="Example Image" width="250" height="250">
+        <h2>Inicio</h2>
+        <nav>
+            <ul>
+                
+                <li><a href="{% url 'pagina1' %}">Desayunos</a></li>
+                <li><a href="{% url 'pagina2' %}">Meriendas</a></li>
+                <li><a href="{% url 'pagina3' %}">Cenas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h3>En este restaurant te encontraras los mejores:</h3>
+    <table border="1px solid black">
+        <tr>
+            
+            <li><th>asados</th></li>
+            <th><img src="{% static 'img/asado.jpg' %}" alt="asado" width="250" height="250"></th>
+            <th>empanadas</th>
+            <th><img src="{% static 'img/empanada.jpg' %}" alt="empanada" width="250" height="250"></th>      
+        </tr>  
+    </table>
+    <br>
+    <table border="1px solid black">
+        <tr>
+            <th>pizzas</th>
+            <th><img src="{% static 'img/pizza.jpg' %}" alt="pizza" width="250" height="250"></th>
+            <th>ravioles</th>
+            <th><img src="{% static 'img/raviol.jpg' %}" alt="ravioles" width="250" height="250"></th>
+        </tr>
+    </table>
+    <br>
+  
+</body>
+</html>
